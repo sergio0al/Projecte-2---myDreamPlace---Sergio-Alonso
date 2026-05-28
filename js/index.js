@@ -24,7 +24,7 @@ function generarDestinacions(destinacions){
     for(let i = 0; i < destinacions.length; i++){
         destinationsContainer.innerHTML += `
         <article>
-            <img src="../images/locations/${destinacions[i].id}.png" alt="${destinacions[i].nom}">
+            <img src="../images/locations/${destinacions[i].id}.png" alt="${destinacions[i].nom}" style="width: 295px; height: 220px; border-radius: 8px;">
             <h4 class="name">${destinacions[i].nom}</h4>
             <p class="properties">${destinacions[i].propietatsCount} properties</p>
         </article>`; 
