@@ -18,8 +18,8 @@ function generarCheckout(checkout){
     
     html += `
         <div class="hotel">
-            <div class="borderPhoto">
-                <img src="images/${checkout[i].id}.png" alt="Lakeside Motel Warefront" class="hotelPhoto">
+            <div class="borderPhoto" style="overflow: hidden; border-top-left-radius: 6px; border-bottom-left-radius: 6px">
+                <img src="images/${checkout[i].id}.png" alt="Lakeside Motel Warefront" class="hotelPhoto" style="width: 400px; border-top-left-radius: 6px; border-bottom-left-radius: 6px">
             </div>
             <h3>${checkout[i].name}</h3>
             <div>
